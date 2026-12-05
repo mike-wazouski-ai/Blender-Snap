@@ -34,4 +34,4 @@ Compatible target: Blender 3.5 and newer.
 
 ## Credits
 
-Creative Editor: Hai Dang Phung Ba
+Creative Editor: FatCat
